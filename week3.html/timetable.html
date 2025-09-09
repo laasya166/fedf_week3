@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fancy Timetable</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f7f7f7;
+    }
+
+    h2 {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .container {
+      width: 95%;
+      margin: 30px auto;
+    }
+
+    table {
+      width: 100%;
+      text-align: center;
+      border-spacing: 0; /* removes cell spacing */
+    }
+
+    th, td {
+      border: 1px solid #444;
+      padding: 0; /* removes cell padding */
+      margin: 0;
+    }
+
+    th {
+      background-color: #222;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>My Weekly Timetable</h2>
+
+  <div class="container">
+    <table>
+      <tr>
+        <th>Day</th>
+        <th>1</th>
+        <th>2</th>
+        <th>3</th>
+        <th>4</th>
+        <th>5</th>
+        <th>6</th>
+        <th>7</th>
+        <th>8</th>
+        <th>9</th>
+        <th>10-13</th>
+        <th>14</th>
+        <th>15</th>
+      </tr>
+
+      <tr>
+        <th>Mon</th>
+        <td colspan="2" class="oops">OOPS<br>S-5<br>H107</td>
+        <td colspan="2" class="dbms">DBMS<br>S-3<br>HC-15C</td>
+        <td>-</td>
+        <td rowspan="6" class="lunch">Lunch</td>
+        <td colspan="2" class="aiml">AIML<br>S-2<br>HC-15B</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+      </tr>
+
+      <tr>
+        <th>Tue</th>
+        <td colspan="2" class="os">OS<br>S-2<br>HC-15B</td>
+        <td colspan="2" class="fedf">FEDF<br>S-1<br>H003</td>
+        <td class="oops">OOPS<br>S-5<br>H107</td>
+        <td colspan="2" class="oops">OOPS<br>S-5<br>H107</td>
+        <td class="aiml">AIML<br>S-2<br>H005</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+      </tr>
+
+      <tr>
+        <th>Wed</th>
+        <td colspan="2" class="aiml">AIML<br>S-2<br>H-005</td>
+        <td colspan="2" class="os">OS<br>S-2<br>H-005</td>
+        <td class="fedf">FEDF<br>S-1<br>H003</td>
+        <td colspan="2" class="sil">SIL<br>S-4<br>H103</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+      </tr>
+
+      <tr>
+        <th>Thu</th>
+        <td colspan="2" class="ps">PS<br>S-2<br>H107</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td colspan="2" class="ps">PS<br>S-2<br>H005</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+      </tr>
+
+      <tr>
+        <th>Fri</th>
+        <td colspan="2" class="dbms">DBMS<br>S-3<br>H102</td>
+        <td colspan="2" class="fedf">FEDF<br>S-1<br>H003</td>
+        <td class="os">OS<br>S-2<br>H005</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+        <td colspan="2" class="tt">TT<br>S-1<br>H104</td>
+        <td>-</td>
+      </tr>
+
+      <tr>
+        <th>Sat</th>
+        <td colspan="2" class="code">CODE<br>S-2<br>H-005</td>
+        <td colspan="2" class="oops">OOPS<br>S-5<br>HC-15D</td>
+        <td class="fedf">FEDF<br>S-1</td>
+        <td>-</td>
+        <td>-</td>
+        <td class="dbms">DBMS<br>S-3<br>H306</td>
+        <td>-</td>
+        <td>-</td>
+        <td>-</td>
+      </tr>
+
+    </table>
+  </div>
+
+</body>
+</html>
